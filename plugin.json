@@ -1,0 +1,17 @@
+{
+  "name": "web-webgl-threejs-scene-setup",
+  "displayName": "Performant 3D Web Embeds and Shader Fallbacks (Nhúng Đồ họa 3D Web Hiệu năng Cao với Three.js và Shader Fallbacks)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-webgl-threejs-scene-setup",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Performant 3D Web Embeds and Shader Fallbacks | Nhúng Đồ họa 3D Web Hiệu năng Cao với Three.js và Shader Fallbacks - Tích hợp cảnh 3D Three.js / WebGL tối ưu vào ứng dụng web với tài",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-webgl-threejs-scene-setup (Nhúng Đồ họa 3D Web Hiệu năng Cao với Three.js và Shader Fallbacks) to my current task",
+    "Validate inputs and checklist for web-webgl-threejs-scene-setup"
+  ]
+}
